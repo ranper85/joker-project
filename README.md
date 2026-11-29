@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Geology rocks, but Geography is where it's at!
+> Have you heard about corduroy pillows?  They're making headlines!
 
 <!-- END -->
 
