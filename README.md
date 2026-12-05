@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What does a clock do when it's hungry? It goes back four seconds!
+> We all know where the Big Apple is but does anyone know where the Minneapolis?
 
 <!-- END -->
 
