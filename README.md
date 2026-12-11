@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Why are graveyards so noisy? Because of all the coffin.
+> Slept like a log last night â¦ woke up in the fireplace.
 
 <!-- END -->
 
