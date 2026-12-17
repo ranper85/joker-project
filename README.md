@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Why does Han Solo like gum? It's chewy!
+> What did Yoda say when he saw himself in 4K? "HDMI"
 
 <!-- END -->
 
