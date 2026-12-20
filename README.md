@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What's a ninja's favorite type of shoes? Sneakers!
+> I just wrote a book on reverse psychology. Do not read it!
 
 <!-- END -->
 
