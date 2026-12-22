@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What do computers and air conditioners have in common? They both become useless when you open windows.
+> An apple a day keeps the bullies away. If you throw it hard enough.
 
 <!-- END -->
 
