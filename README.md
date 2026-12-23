@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Why did the feline fail the lie detector test? Because he be lion.
+> What's orange and sounds like a parrot? A Carrot.
 
 <!-- END -->
 
