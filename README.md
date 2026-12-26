@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> The invention of the wheel was what got things rolling
+> Whatâs brown and sounds like a bell? Dung!
 
 <!-- END -->
 
