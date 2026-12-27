@@ -5,7 +5,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Whiteboards ... are remarkable.
+> When you have a bladder infection, urine trouble.
 
 <!-- END -->
 
